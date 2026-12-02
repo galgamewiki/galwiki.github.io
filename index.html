@@ -1,9 +1,683 @@
-<!doctype html><html lang="zh-CN"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<script data-cfasync="false" src="https://bauval.org/14/d4899333fb072c881e2fa384426939c5"></script>
-<title>Galgame网站｜Galgame 站点目录与资源导航</title><meta name="description" content="Galgame网站精选百科资料、社区、资讯评测、正版发行平台与资源入口，快速发现值得收藏的视觉小说站点。">
-<link rel="canonical" href="https://galwiki.github.io/"><meta property="og:type" content="website"><meta property="og:site_name" content="Galgame网站"><meta property="og:title" content="Galgame网站｜Galgame 站点目录与资源导航"><meta property="og:description" content="发现值得收藏的 Galgame 百科、社区、资讯和发行平台。"><meta property="og:url" content="https://galwiki.github.io/"><meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="assets/css/style.css"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Galgame网站","url":"https://galwiki.github.io/","potentialAction":{"@type":"SearchAction","target":"https://galwiki.github.io/?q={search_term_string}","query-input":"required name=search_term_string"}}</script>
-</head><body><header class="masthead"><div class="wrap topbar"><a class="brand" href="./"><span class="brand-mark">G</span><span>Galgame<strong>网站</strong></span></a><nav aria-label="主导航"><a href="#directory">站点目录</a><a href="#about">关于本站</a></nav></div><div class="wrap intro"><p class="eyebrow">THE VISUAL NOVEL INDEX · 2026</p><h1>把喜欢的 Galgame<br><em>放进同一张地图。</em></h1><p>从资料库到社区，从正版发行平台到资源索引，给每一个想探索视觉小说的人一份清晰目录。</p><a class="button" href="#directory">浏览站点目录 <span>↓</span></a></div></header>
-<main id="directory" class="wrap directory"><div class="directory-head"><div><p class="eyebrow">CURATED DIRECTORY</p><h2>站点目录</h2></div><div class="controls"><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="搜索名称、标签或简介" aria-label="搜索站点"></label><select id="sort" aria-label="排序"><option value="score">按评分</option><option value="name">按名称</option><option value="updated">按更新</option></select></div></div><div id="filters" class="filters" role="group" aria-label="分类筛选"></div><p id="count" class="count" aria-live="polite"></p><div id="cards" class="cards"><p class="loading">正在加载目录…</p></div></main>
-<section id="about" class="wrap about"><p class="eyebrow">ABOUT THIS INDEX</p><h2>一个由玩家维护的<br><em>开放目录。</em></h2><p>本站只做站点索引与公开信息整理，不托管第三方内容。访问下载资源站前，请自行判断版权、文件安全与当地法律。</p></section><div class="ad-slot" data-ad-slot aria-label="广告"></div><footer class="wrap footer"><span>© 2026 Galgame网站 · 本网站由 Galgame Wiki 赞助和支持</span><span>公开目录 · 持续更新</span><a href="sitemap.xml">Sitemap</a></footer><script src="assets/js/app.js" defer></script><script src="assets/js/ads.js" defer></script></body></html>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Galwiki · 中文 Galgame 视觉小说档案馆</title>
+<meta name="theme-color" content="#0b0b14" />
+<meta name="description" content="Galwiki 是面向 Galgame / 视觉小说的中文开放档案馆，收录作品、会社、术语、工具、研究与圣地巡礼，开放共建。" />
+<link rel="canonical" href="https://www.galgamewiki.com/" />
+<meta property="og:title" content="Galwiki · 中文 Galgame 视觉小说档案馆" />
+<meta property="og:description" content="作品、会社、术语、工具、研究与圣地巡礼，一座持续生长的 Galgame 档案馆。" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://www.galgamewiki.com/" />
+<meta property="og:image" content="https://www.galgamewiki.com/wp-content/uploads/2026/06/28072017466-scaled.jpg" />
+<meta name="robots" content="index, follow" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Galwiki",
+  "alternateName": "GalgameWiki",
+  "url": "https://www.galgamewiki.com/",
+  "description": "面向 Galgame / 视觉小说的中文开放档案馆",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.galgamewiki.com/search?q={search_term_string}",
+    "query_input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+@import url('https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,700;14..32,900&display=swap');
+
+:root{
+  --bg:#0b0b14;
+  --bg-soft:#101019;
+  --ink:#eef1fb;
+  --muted:#8f97ae;
+  --line:rgba(255,255,255,.075);
+  --line-strong:rgba(255,255,255,.14);
+  --accent:#8b7cf8;
+  --accent-dim:rgba(139,124,248,.14);
+  --gold:#e8c37a;
+  --card:rgba(255,255,255,.026);
+  --max:1120px;
+}
+
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:'Inter','PingFang SC',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  background:var(--bg);color:var(--ink);
+  line-height:1.75;overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+}
+
+/* ---------- 背景层：光晕 + 网格 + 噪点 ---------- */
+body::before{
+  content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(900px 520px at 12% -6%, rgba(139,124,248,.16), transparent 62%),
+    radial-gradient(760px 480px at 96% 18%, rgba(232,195,122,.055), transparent 60%),
+    radial-gradient(700px 600px at 40% 108%, rgba(70,110,255,.08), transparent 62%);
+}
+body::after{
+  content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.5;
+  background-image:
+    linear-gradient(rgba(255,255,255,.028) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.028) 1px, transparent 1px);
+  background-size:88px 88px;
+  -webkit-mask-image:radial-gradient(120% 90% at 50% 0%, #000 0%, transparent 72%);
+  mask-image:radial-gradient(120% 90% at 50% 0%, #000 0%, transparent 72%);
+}
+
+/* ---------- 导航 ---------- */
+.nav{
+  position:fixed;top:0;left:0;right:0;z-index:60;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.85rem clamp(1rem,4vw,2.2rem);
+  background:rgba(11,11,20,.72);
+  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  border-bottom:1px solid var(--line);
+}
+.brand{
+  display:inline-flex;align-items:center;gap:.55rem;
+  text-decoration:none;color:var(--ink);
+  font-weight:900;font-size:1.02rem;letter-spacing:-.015em;
+}
+.brand-mark{
+  width:22px;height:22px;border-radius:7px;position:relative;flex:0 0 auto;
+  background:linear-gradient(140deg,#8b7cf8,#4c3fd6 62%,#2c2380);
+  box-shadow:0 0 18px rgba(139,124,248,.45), inset 0 1px 0 rgba(255,255,255,.28);
+}
+.brand-mark::after{
+  content:"";position:absolute;inset:6px 6px auto 6px;height:2px;border-radius:2px;
+  background:rgba(255,255,255,.75);
+}
+.brand b{font-weight:900}
+.brand span{color:var(--gold);font-weight:900}
+
+.nav-links{display:flex;align-items:center;gap:.15rem}
+.nav-links a{
+  color:var(--muted);text-decoration:none;font-size:.8rem;font-weight:600;
+  padding:.4rem .78rem;border-radius:8px;transition:color .22s,background .22s;
+  white-space:nowrap;
+}
+.nav-links a:hover{color:var(--ink);background:rgba(255,255,255,.05)}
+.nav-go{
+  color:#0b0b14 !important;font-weight:800 !important;
+  background:linear-gradient(135deg,#c9c1ff,#8b7cf8);
+  box-shadow:0 6px 20px rgba(139,124,248,.3);
+}
+.nav-go:hover{background:linear-gradient(135deg,#d8d2ff,#9d90ff) !important}
+
+/* ---------- 容器 ---------- */
+.wrap{position:relative;z-index:2;width:100%;max-width:var(--max);margin:0 auto;padding:0 clamp(1.1rem,4vw,2rem)}
+
+/* ---------- HERO：左对齐双栏 ---------- */
+.hero{
+  position:relative;z-index:2;
+  padding:clamp(6.4rem,15vw,9.2rem) 0 clamp(3rem,7vw,4.6rem);
+}
+.hero-grid{
+  display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr);
+  gap:clamp(2rem,5vw,4rem);align-items:start;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.6rem;
+  font:800 .58rem/1 Inter,sans-serif;letter-spacing:.32em;text-transform:uppercase;
+  color:rgba(201,193,255,.62);margin-bottom:1.5rem;
+}
+.eyebrow::before{
+  content:"";width:30px;height:1px;
+  background:linear-gradient(90deg,transparent,var(--accent));
+}
+.eyebrow i{
+  width:5px;height:5px;border-radius:50%;background:#48d58a;
+  box-shadow:0 0 10px #48d58a;
+}
+
+.hero h1{
+  font-size:clamp(2.15rem,5.6vw,3.9rem);
+  font-weight:900;letter-spacing:-.045em;line-height:1.1;
+  margin-bottom:1.4rem;
+}
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(100deg,#fff 8%,#c9c1ff 46%,#8b7cf8 78%,#6a5cf0 100%);
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+.hero h1 u{
+  text-decoration:none;position:relative;
+  background:linear-gradient(100deg,#f5dfae,#e8c37a 60%,#cf9e4b);
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+.hero-lead{
+  color:var(--muted);font-size:clamp(.94rem,1.6vw,1.04rem);
+  line-height:1.95;max-width:36em;margin-bottom:.9rem;
+}
+.hero-lead strong{color:#dfe4f5;font-weight:700}
+.hero-lead + .hero-lead{margin-bottom:2rem}
+
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.78rem 1.7rem;border-radius:12px;
+  font-size:.9rem;font-weight:700;letter-spacing:.01em;
+  text-decoration:none;border:1px solid transparent;
+  transition:transform .28s cubic-bezier(.22,1,.36,1),box-shadow .28s,background .28s,border-color .28s;
+}
+.btn-solid{
+  color:#0b0b14;
+  background:linear-gradient(135deg,#d6d0ff,#8b7cf8);
+  box-shadow:0 10px 30px rgba(139,124,248,.3);
+}
+.btn-solid:hover{transform:translateY(-2px);box-shadow:0 16px 42px rgba(139,124,248,.45)}
+.btn-line{
+  color:var(--ink);background:rgba(255,255,255,.035);
+  border-color:var(--line-strong);
+}
+.btn-line:hover{transform:translateY(-2px);background:rgba(255,255,255,.075);border-color:rgba(255,255,255,.26)}
+.btn .arw{transition:transform .28s}
+.btn:hover .arw{transform:translateX(4px)}
+
+/* ---------- 速览档案卡 ---------- */
+.dossier{
+  position:relative;border:1px solid var(--line);border-radius:16px;
+  background:linear-gradient(160deg,rgba(255,255,255,.045),rgba(255,255,255,.012)),rgba(12,12,22,.6);
+  overflow:hidden;
+}
+.dossier-head{
+  display:flex;align-items:center;justify-content:space-between;gap:.8rem;
+  padding:.85rem 1.1rem;border-bottom:1px solid var(--line);
+  background:rgba(255,255,255,.018);
+}
+.dossier-head span{
+  font:800 .55rem/1 Inter,sans-serif;letter-spacing:.24em;
+  color:rgba(201,193,255,.55);text-transform:uppercase;
+}
+.dossier-head em{
+  font:700 .55rem/1 Inter,sans-serif;letter-spacing:.16em;font-style:normal;
+  color:rgba(143,151,174,.6);
+}
+.dossier-list{display:block}
+.dossier-row{
+  display:flex;align-items:baseline;justify-content:space-between;gap:1rem;
+  padding:.92rem 1.1rem;border-bottom:1px solid var(--line);
+  transition:background .28s;
+}
+.dossier-row:last-child{border-bottom:0}
+.dossier-row:hover{background:rgba(139,124,248,.07)}
+.dossier-row .k{font-size:.78rem;color:var(--muted);font-weight:600}
+.dossier-row .v{
+  font-size:1.12rem;font-weight:900;letter-spacing:-.02em;
+  color:var(--gold);font-variant-numeric:tabular-nums;
+  text-shadow:0 0 18px rgba(232,195,122,.22);
+}
+.dossier-foot{
+  padding:.7rem 1.1rem;border-top:1px solid var(--line);
+  background:rgba(0,0,0,.16);
+  font:600 .6rem/1.4 Inter,sans-serif;letter-spacing:.06em;
+  color:rgba(143,151,174,.62);
+}
+
+/* ---------- 章节：侧栏目录 + 正文 ---------- */
+.chapter{
+  position:relative;z-index:2;
+  padding:clamp(2.6rem,6vw,4.4rem) 0;
+  border-top:1px solid var(--line);
+}
+.chapter-grid{
+  display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);
+  gap:clamp(1.6rem,4.5vw,3.6rem);align-items:start;
+}
+.chapter-aside{position:sticky;top:92px}
+.chapter-no{
+  font:900 .68rem/1 Inter,sans-serif;letter-spacing:.2em;
+  color:var(--accent);opacity:.85;margin-bottom:.6rem;
+  display:block;
+}
+.chapter-aside h2{
+  font-size:clamp(1.12rem,2.2vw,1.4rem);font-weight:800;
+  letter-spacing:-.02em;line-height:1.3;margin-bottom:.55rem;
+}
+.chapter-aside .en{
+  display:block;font:700 .56rem/1 Inter,sans-serif;
+  letter-spacing:.22em;text-transform:uppercase;
+  color:rgba(143,151,174,.5);
+}
+.chapter-body p{
+  color:var(--muted);font-size:.96rem;line-height:1.95;
+  margin-bottom:1rem;max-width:44em;
+}
+.chapter-body p:last-child{margin-bottom:0}
+.chapter-body strong{color:#dfe4f5;font-weight:700}
+
+.pills{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:1.4rem}
+.pill{
+  padding:.3rem .72rem;border-radius:999px;font-size:.7rem;font-weight:600;
+  color:rgba(223,228,245,.72);
+  border:1px solid rgba(139,124,248,.18);
+  background:rgba(139,124,248,.07);
+}
+
+/* ---------- 索引列表（收录范围） ---------- */
+.index-list{margin-top:.4rem;border-top:1px solid var(--line)}
+.index-row{
+  display:grid;grid-template-columns:56px minmax(0,1fr);
+  gap:1.1rem;align-items:start;
+  padding:1.25rem .2rem 1.25rem .2rem;
+  border-bottom:1px solid var(--line);
+  position:relative;transition:background .3s;
+  border-radius:4px;
+}
+.index-row::before{
+  content:"";position:absolute;left:-.55rem;top:1.1rem;bottom:1.1rem;width:2px;
+  border-radius:2px;background:var(--accent);
+  opacity:0;transform:scaleY(.3);
+  transition:opacity .3s,transform .35s cubic-bezier(.22,1,.36,1);
+}
+.index-row:hover{background:rgba(255,255,255,.022)}
+.index-row:hover::before{opacity:1;transform:scaleY(1)}
+.index-row .num{
+  font:900 .92rem/1.4 Inter,sans-serif;letter-spacing:.04em;
+  color:rgba(139,124,248,.72);padding-top:.15rem;
+  transition:color .3s;
+}
+.index-row:hover .num{color:var(--gold)}
+.index-row h3{font-size:.98rem;font-weight:800;margin-bottom:.28rem;letter-spacing:-.01em}
+.index-row p{color:var(--muted);font-size:.84rem;line-height:1.7;margin:0;max-width:46em}
+
+/* ---------- 原则 ---------- */
+.principle-list{display:grid;gap:.85rem;margin-top:.4rem}
+.principle{
+  position:relative;padding:1.15rem 1.25rem 1.15rem 1.5rem;
+  border:1px solid var(--line);border-radius:12px;
+  background:var(--card);
+  transition:border-color .3s,background .3s,transform .3s;
+}
+.principle::before{
+  content:"";position:absolute;left:0;top:1.15rem;bottom:1.15rem;width:3px;
+  border-radius:0 3px 3px 0;
+  background:linear-gradient(180deg,#8b7cf8,#4c3fd6);
+}
+.principle:hover{transform:translateX(3px);border-color:rgba(139,124,248,.3);background:rgba(139,124,248,.055)}
+.principle h3{font-size:.94rem;font-weight:800;margin-bottom:.3rem}
+.principle p{color:var(--muted);font-size:.83rem;line-height:1.7;margin:0}
+
+/* ---------- 参与步骤 ---------- */
+.step-track{
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:1px;margin-top:.6rem;
+  border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  background:rgba(255,255,255,.06);
+}
+.step{
+  padding:1.3rem 1.05rem;background:rgba(12,12,22,.8);
+  transition:background .3s;
+}
+.step:hover{background:rgba(139,124,248,.08)}
+.step .s-no{
+  font:800 .58rem/1 Inter,sans-serif;letter-spacing:.2em;
+  color:rgba(139,124,248,.7);margin-bottom:.7rem;display:block;
+}
+.step h3{font-size:.9rem;font-weight:800;margin-bottom:.3rem}
+.step p{color:var(--muted);font-size:.78rem;line-height:1.65;margin:0}
+
+/* ---------- CTA 横条 ---------- */
+.cta{
+  position:relative;z-index:2;
+  margin:clamp(2rem,5vw,3.4rem) auto 0;
+  padding:clamp(1.8rem,4.5vw,2.8rem);
+  border:1px solid rgba(139,124,248,.22);border-radius:18px;
+  background:
+    radial-gradient(680px 240px at 8% 0%, rgba(139,124,248,.16), transparent 62%),
+    linear-gradient(145deg,rgba(255,255,255,.045),rgba(255,255,255,.008));
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1.6rem;flex-wrap:wrap;
+}
+.cta h2{
+  font-size:clamp(1.22rem,2.8vw,1.72rem);font-weight:900;
+  letter-spacing:-.03em;line-height:1.28;margin-bottom:.4rem;
+}
+.cta h2 em{
+  font-style:normal;
+  background:linear-gradient(100deg,#f5dfae,#e8c37a);
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+.cta p{color:var(--muted);font-size:.86rem;line-height:1.75;margin:0;max-width:34em}
+
+/* ---------- Footer ---------- */
+.foot{
+  position:relative;z-index:2;
+  margin-top:clamp(2.6rem,6vw,4rem);
+  border-top:1px solid var(--line);
+  padding:2.2rem 0 2.6rem;
+}
+.foot-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1.2rem;flex-wrap:wrap;
+}
+.foot-links{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem}
+.foot-links a{
+  color:var(--muted);text-decoration:none;font-size:.76rem;font-weight:600;
+  transition:color .24s;
+}
+.foot-links a:hover{color:var(--ink)}
+.foot-meta{color:rgba(143,151,174,.6);font-size:.72rem;line-height:1.7}
+.foot-meta b{color:rgba(223,228,245,.8);font-weight:700}
+.foot-cc{font-size:.68rem;opacity:.7;margin-top:.2rem}
+
+/* ---------- 入场动效 ---------- */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .75s cubic-bezier(.22,1,.36,1),transform .75s cubic-bezier(.22,1,.36,1)}
+.rv.in{opacity:1;transform:none}
+
+/* ---------- 响应式 ---------- */
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:2.2rem}
+  .chapter-grid{grid-template-columns:1fr;gap:1.2rem}
+  .chapter-aside{position:static;top:auto}
+  .chapter-aside h2{font-size:1.15rem}
+  .step-track{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:640px){
+  .nav-links a:not(.nav-go){display:none}
+  .hero{padding-top:6rem}
+  .hero h1{font-size:clamp(1.95rem,8.6vw,2.6rem)}
+  .dossier-row{padding:.82rem 1rem}
+  .dossier-row .v{font-size:1.02rem}
+  .index-row{grid-template-columns:40px minmax(0,1fr);gap:.8rem;padding:1.05rem .1rem}
+  .step-track{grid-template-columns:1fr}
+  .cta{flex-direction:column;align-items:flex-start}
+  .cta .btn-row{width:100%}
+  .cta .btn{width:100%;justify-content:center}
+  .foot-inner{flex-direction:column;align-items:flex-start;gap:1rem}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  .rv{opacity:1!important;transform:none!important}
+}
+</style>
+</head>
+<body>
+
+<!-- ===== 导航 ===== -->
+<header class="nav">
+  <a class="brand" href="https://www.galgamewiki.com/">
+    <span class="brand-mark" aria-hidden="true"></span>
+    <b>Gal</b><span>wiki</span>
+  </a>
+  <nav class="nav-links">
+    <a href="#about">介绍</a>
+    <a href="#scope">收录</a>
+    <a href="#principles">原则</a>
+    <a href="#join">参与</a>
+    <a class="nav-go" href="https://www.galgamewiki.com/">进入网站 →</a>
+  </nav>
+</header>
+
+<main>
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow"><i></i>GALWIKI / 中文视觉小说档案馆</span>
+          <h1>
+            一部作品之外，<br />
+            还有整个 <em>Galgame</em> 世界。
+          </h1>
+          <p class="hero-lead">
+            <strong>Galwiki</strong> 是一座面向 Galgame / 视觉小说的中文开放档案馆。
+            我们不只记录“这部作品讲了什么”，也把人物、会社、术语、工具、研究与文化现场
+            一并归档，让它们彼此引用、彼此支撑。
+          </p>
+          <p class="hero-lead">
+            资料会散佚，记忆会模糊。所以我们需要一个地方，把碎片收好、连起来，
+            并且允许任何人继续修订它。
+          </p>
+          <div class="btn-row">
+            <a class="btn btn-solid" href="https://www.galgamewiki.com/">进入 Galwiki <span class="arw">→</span></a>
+            <a class="btn btn-line" href="#about">先读介绍</a>
+          </div>
+        </div>
+
+        <!-- 速览档案卡 -->
+        <aside class="dossier" aria-label="档案馆速览">
+          <div class="dossier-head">
+            <span>Archive at a Glance</span>
+            <em>GW / 2026</em>
+          </div>
+          <div class="dossier-list">
+            <div class="dossier-row"><span class="k">注册用户</span><span class="v">10万+</span></div>
+            <div class="dossier-row"><span class="k">作品词条</span><span class="v">1,200+</span></div>
+            <div class="dossier-row"><span class="k">累计浏览量</span><span class="v">12亿+</span></div>
+            <div class="dossier-row"><span class="k">活跃编辑者</span><span class="v">3,800+</span></div>
+          </div>
+          <div class="dossier-foot">持续更新 · 持续扩张 · 持续共建</div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 01 介绍 ===== -->
+  <section class="chapter" id="about">
+    <div class="wrap">
+      <div class="chapter-grid">
+        <aside class="chapter-aside rv">
+          <span class="chapter-no">01</span>
+          <h2>这是什么</h2>
+          <span class="en">About Galwiki</span>
+        </aside>
+        <div class="chapter-body rv">
+          <p>
+            Galwiki 是一个由社区共同编写的 Galgame / 视觉小说知识站点。
+            它同时是<strong>百科</strong>、<strong>文章库</strong>、<strong>教程站</strong>与<strong>研究入口</strong>——
+            你可以在同一个地方查词条、读长文、学工具、找资料，也可以直接动手修改你认为不对的地方。
+          </p>
+          <p>
+            我们不做封闭的“资料大全”，而更像一座开放的档案馆：
+            每个条目都有来源、有讨论、有修订记录，也欢迎被后来者继续补完。
+            从核心概念到圣地巡礼，从会社沿革到引擎与汉化工具，都能在这里找到自己的位置。
+          </p>
+          <div class="pills">
+            <span class="pill">百科</span>
+            <span class="pill">文章</span>
+            <span class="pill">教程</span>
+            <span class="pill">研究</span>
+            <span class="pill">圣地巡礼</span>
+            <span class="pill">开放共建</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 02 收录范围 ===== -->
+  <section class="chapter" id="scope">
+    <div class="wrap">
+      <div class="chapter-grid">
+        <aside class="chapter-aside rv">
+          <span class="chapter-no">02</span>
+          <h2>收录什么</h2>
+          <span class="en">Scope of Collection</span>
+        </aside>
+        <div class="chapter-body rv">
+          <div class="index-list">
+            <div class="index-row">
+              <span class="num">01</span>
+              <div>
+                <h3>核心概念与术语</h3>
+                <p>词源、定义、类型划分、叙事理论与美学概念，构成理解 Galgame 的基础坐标。</p>
+              </div>
+            </div>
+            <div class="index-row">
+              <span class="num">02</span>
+              <div>
+                <h3>作品与会社</h3>
+                <p>按会社梳理作品资料，提供专题、词条与游玩入口，可以从作品反查整个制作体系。</p>
+              </div>
+            </div>
+            <div class="index-row">
+              <span class="num">03</span>
+              <div>
+                <h3>亚文化与社区现象</h3>
+                <p>角色扮演、御宅术语、声优文化与同人创作，记录围绕视觉小说生长出来的文化现场。</p>
+              </div>
+            </div>
+            <div class="index-row">
+              <span class="num">04</span>
+              <div>
+                <h3>工具与技术</h3>
+                <p>模拟器、解包、引擎、美术与汉化工具，把从“玩”到“做”的完整工作流纳入知识体系。</p>
+              </div>
+            </div>
+            <div class="index-row">
+              <span class="num">05</span>
+              <div>
+                <h3>圣地巡礼</h3>
+                <p>从中国大陆到九州、关西、冲绳、北海道与关东，逐步建立属于 Galgame 的地理坐标。</p>
+              </div>
+            </div>
+            <div class="index-row">
+              <span class="num">06</span>
+              <div>
+                <h3>研究与论文</h3>
+                <p>通过《Galgame研究》等方向，讨论视觉小说的媒介、叙事、文化与产业价值，并推动开放获取。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 03 编辑原则 ===== -->
+  <section class="chapter" id="principles">
+    <div class="wrap">
+      <div class="chapter-grid">
+        <aside class="chapter-aside rv">
+          <span class="chapter-no">03</span>
+          <h2>我们怎么编辑</h2>
+          <span class="en">Editorial Principles</span>
+        </aside>
+        <div class="chapter-body rv">
+          <p>
+            Galwiki 的条目不是一次性写完的公告，而是被反复打磨的公共文本。
+            以下三条，是我们希望所有编辑者共同遵守的底线。
+          </p>
+          <div class="principle-list">
+            <div class="principle">
+              <h3>可核查，而不是可争论</h3>
+              <p>观点可以不同，事实应当有来源。我们优先记录可追溯的信息，并为争议保留说明空间。</p>
+            </div>
+            <div class="principle">
+              <h3>结构化，而不是堆砌</h3>
+              <p>词条按统一结构组织：定义、沿革、关联、参考。让知识可以被检索、被引用、被继续扩展。</p>
+            </div>
+            <div class="principle">
+              <h3>开放，而不是封闭</h3>
+              <p>内容采用 CC BY-NC-SA 4.0 许可，任何人可以在署名、非商业、相同方式共享的前提下使用与再创作。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 04 参与 ===== -->
+  <section class="chapter" id="join">
+    <div class="wrap">
+      <div class="chapter-grid">
+        <aside class="chapter-aside rv">
+          <span class="chapter-no">04</span>
+          <h2>如何参与</h2>
+          <span class="en">How to Contribute</span>
+        </aside>
+        <div class="chapter-body rv">
+          <p>不需要申请编辑权限才能开始。发现一处缺失，就是参与的起点。</p>
+          <div class="step-track">
+            <div class="step">
+              <span class="s-no">STEP 01</span>
+              <h3>发现问题</h3>
+              <p>找到缺失、过时或需要补充的资料。</p>
+            </div>
+            <div class="step">
+              <span class="s-no">STEP 02</span>
+              <h3>开始编辑</h3>
+              <p>撰写文章，或直接进入词条编辑页修改。</p>
+            </div>
+            <div class="step">
+              <span class="s-no">STEP 03</span>
+              <h3>提交审核</h3>
+              <p>填写修改摘要并提交，等待审核与反馈。</p>
+            </div>
+            <div class="step">
+              <span class="s-no">STEP 04</span>
+              <h3>进入档案</h3>
+              <p>内容通过后成为公共知识，被更多人引用。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <div class="wrap">
+    <section class="cta rv">
+      <div>
+        <h2>从一部作品开始，<br />走进这座 <em>持续生长的档案馆</em></h2>
+        <p>查一条词条、读一篇文章、改一处错漏——Galwiki 的下一版，可能就是由你写下的。</p>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-solid" href="https://www.galgamewiki.com/">进入 Galwiki <span class="arw">→</span></a>
+        <a class="btn btn-line" href="http://flarum.galgamewiki.com/">前往交流论坛</a>
+      </div>
+    </section>
+  </div>
+
+  <!-- ===== Footer ===== -->
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot-inner">
+        <nav class="foot-links">
+          <a href="https://www.galgamewiki.com/">首页</a>
+          <a href="https://www.galgamewiki.com/wiki/">Wiki 词条</a>
+          <a href="https://www.galgamewiki.com/%e5%85%b3%e4%ba%8e%e6%88%91%e4%bb%ac">关于我们</a>
+          <a href="http://flarum.galgamewiki.com/">交流论坛</a>
+        </nav>
+        <div class="foot-meta">
+          <div><b>Galwiki</b> · 中文 Galgame 视觉小说档案馆 · © 2026</div>
+          <div class="foot-cc">内容采用 CC BY-NC-SA 4.0 许可 · 共建开放的知识生态</div>
+        </div>
+      </div>
+    </div>
+  </footer>
+</main>
+
+<script>
+/* 滚动入场 */
+(function () {
+  var els = document.querySelectorAll('.rv');
+  if (!('IntersectionObserver' in window)) {
+    els.forEach(function (el) { el.classList.add('in'); });
+    return;
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.14, rootMargin: '0px 0px -6% 0px' });
+  els.forEach(function (el) { io.observe(el); });
+})();
+</script>
+</body>
+</html>
